@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Format a Business Letter - FreelanceLab</title>
+    <link rel="stylesheet" href="../../style.css">
+    <link rel="stylesheet" href="exercise1.css">
+</head>
+<body>
+    <header>
+        <h1>FreelanceLab</h1>
+        <p>Learn, Practice, Become Freelance-Ready</p>
+        <a href="../index.html">← Back to Modules</a>
+    </header>
+    <main>
+        <section class="exercise-container">
+            <h2>Format a Business Letter</h2>
+            <div class="instructions" id="exercise-instructions">
+                Take the following raw text and format it as a professional business letter using proper heading, date, recipient address, subject line, body, and signature.
+            </div>
+            
+            <div class="raw-text" id="raw-text-area">
+john doe
+123 business rd
+new york, ny 10001
+august 10, 2026
+to whom it may concern
+
+i am writing to inquire about your services
+
+please let me know your rates
+
+sincerely
+
+john doe
+            </div>
+            
+            <div class="toolbar">
+                <button onclick="formatBold()">B</button>
+                <button onclick="formatItalic()">I</button>
+                <button onclick="formatUnderline()">U</button>
+                <button onclick="formatAlignLeft()">Align Left</button>
+                <button onclick="formatAlignCenter()">Align Center</button>
+                <button onclick="formatAlignRight()">Align Right</button>
+                <button onclick="formatFontSize(14)">14pt</button>
+                <button onclick="formatFontSize(16)">16pt</button>
+                <button onclick="formatFontSize(18)">18pt</button>
+                <select id="font-family" onchange="changeFontFamily()">
+                    <option value="Arial">Arial</option>
+                    <option value="Calibri">Calibri</option>
+                    <option value="Times New Roman">Times New Roman</option>
+                    <option value="Georgia">Georgia</option>
+                </select>
+            </div>
+            
+            <div class="editor" id="editor-area" contenteditable="true" spellcheck="false"></div>
+            
+            <div class="button-group">
+                <button id="clear-btn">Clear Formatting</button>
+                <button id="submit-btn">Submit for Evaluation</button>
+                <button id="reset-btn">Reset to Raw Text</button>
+            </div>
+            
+            <div id="feedback-area"></div>
+        </section>
+    </main>
+    <script src="../../script.js"></script>
+    <script src="exercise1.js"></script>
+</body>
+</html>
